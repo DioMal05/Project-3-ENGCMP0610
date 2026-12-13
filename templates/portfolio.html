@@ -1,0 +1,64 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h1 class="mt-4">My Portfolio</h1>
+<p class="text-secondary">Projects I worked on during hackathons.</p>
+<hr>
+
+
+
+
+<div class="card mb-4" style="border-color: darkblue;">
+    <div class="card-body">
+        <span class="badge bg-primary">SteelHacks XIII - September 2026</span>
+        <h2 class="mt-2">Founder's Files</h2>
+        <p>
+            Founder's Files is a web application that helps people evaluate
+            business ideas. It looks at demand, competition, timing, and the
+            potential advantage of a business idea.
+        </p>
+
+        <h5>My Contributions</h5>
+        <p>
+            I helped develop the application, worked with the team using Git,
+            and researched accounting information to help create the scoring
+            system. I also contributed to the financial simulator.
+        </p>
+
+        <h5>Skills Used</h5>
+        <p>Python, Flask, HTML, CSS, JavaScript, React, SQL, and Git.</p>
+    </div>
+</div>
+
+
+
+
+
+
+<div class="card mb-4" style="border-color: yellow;">
+    <div class="card-body">
+        <span class="badge bg-primary">SheInnovates - February 2026</span>
+        <h2 class="mt-2">PittPath</h2>
+        <p>
+            PittPath is an indoor navigation application designed to help
+            students find specific classrooms inside university buildings.
+            It uses Wi-Fi signal strength to estimate someone's location.
+        </p>
+
+        <h5>My Contributions</h5>
+        <p>
+            I worked on the full-stack application, including data structures
+            for building layouts, floor plan features, REST APIs, and updates
+            to the user interface.
+        </p>
+
+        <h5>Skills Used</h5>
+        <p>Java, Spring Boot, Python, HTML, CSS, JavaScript, and SQLite.</p>
+    </div>
+</div>
+
+<!-- Bootstrap alert component -->
+<div class="alert alert-info" role="alert">
+    More projects to come (SheInnovates 2027)
+</div>
+{% endblock %}

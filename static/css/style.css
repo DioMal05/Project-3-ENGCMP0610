@@ -1,0 +1,45 @@
+body {
+    background-color: #ffffff;
+    background-image: linear-gradient(to bottom right, #fde871, #557aff);
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: #202b3a;
+}
+
+/* bold in narbar */
+.navbar-brand {
+    font-weight: bold;
+}
+
+/* highlight links when hovered for js */
+.nav-link.highlight {
+    background-color: #ffed88;
+    color: black;
+    border-radius: 5px;
+}
+
+
+
+/* space around cards. */
+.card {
+    margin-top: 10px;
+    border-width: 5px;
+}
+.card-yellow{
+    border-color: gold;
+}
+.card-blue{
+    border-color: darkblue;
+}
+
+
+
+.education-list{
+    border-width: 10px;
+}
+
+.headshot-image{
+    border: 5px solid royalblue;
+}

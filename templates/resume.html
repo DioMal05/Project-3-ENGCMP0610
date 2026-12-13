@@ -1,0 +1,65 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1 class="mt-4">Resume</h1>
+<p class="text-secondary">My education, work experience, and technical skills.</p>
+<hr>
+
+<h2>Education</h2>
+<div class="card mb-3" style="border-color: darkblue;">
+    <div class="card-body">
+        <h5>University of Pittsburgh</h5>
+        <p>
+            Computer Science Major, Information Science Minor<br>
+            Expected Graduation: May 2028<br>
+            Current GPA: 3.6
+        </p>
+    </div>
+</div>
+
+<hr>
+<h2>Work Experience</h2>
+
+
+<div class="card mb-3" style="border-color: yellow;">
+    <div class="card-body">
+        <h5>AI Trainer and Evaluator</h5>
+        <p class="text-secondary">Data Annotation | May 2026 - Present</p>
+        <ul>
+            <li>Evaluated AI responses for accuracy, helpfulness, and instruction-following.</li>
+            <li>Checked responses against reliable sources and explained evaluation decisions.</li>
+            <li>Created prompts to test AI systems and identify weaknesses.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="card mb-3" style="border-color: yellow;">
+    <div class="card-body">
+        <h5>Digital Forensics Intern</h5>
+        <p class="text-secondary">Westmoreland County District Attorney's Office | May 2026 - August 2026</p>
+        <ul>
+            <li>Examined electronic devices using digital forensic software.</li>
+            <li>Worked with data imaging, password recovery, and deleted file recovery.</li>
+            <li>Handled sensitive digital evidence while following confidentiality procedures.</li>
+        </ul>
+    </div>
+</div>
+
+<div class="card mb-3" style="border-color: yellow;">
+    <div class="card-body">
+        <h5>Tax Accounting Intern</h5>
+        <p class="text-secondary">Emmett A. Pais, CPA PC | January 2024 - April 2024</p>
+        <ul>
+            <li>Processed tax forms and entered financial information into accounting software.</li>
+            <li>Organized confidential financial documents.</li>
+            <li>Used computer and data entry skills to assist with tax preparation.</li>
+        </ul>
+    </div>
+</div>
+
+<hr>
+<h2>Technical Skills</h2>
+<p><strong>Languages:</strong> Java, Python, C, MIPS Assembly, HTML, CSS, JavaScript</p>
+<p><strong>Tools:</strong> Flask, Git, VS Code, pandas, NumPy, Matplotlib</p>
+{% endblock %}

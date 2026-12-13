@@ -1,0 +1,67 @@
+<!-- Basically "#include base.html" -->
+{% extends "base.html" %}
+
+{% block content %}
+<div class="row align-items-center">
+    <div class="col-md-8">
+        <h1>Hi, I'm Dionysios Mallas.</h1>
+        <h4 class="text-secondary">Computer Science Student at the University of Pittsburgh</h4>
+
+        
+    </div>
+        <div class="col-md-4 text-center">
+            <div style="padding: 20px;">
+                <div>
+                    <img src="{{ url_for('static', filename='images/headshot.png') }}" class="headshot-image" style="max-width: 350px;">
+                </div>
+            </div>
+        </div>
+</div>
+
+
+
+
+<div class="row mt-4">
+    <div class="col-md-8">
+        <div style="padding-bottom: 10px;">
+            <h2>About Me</h2>
+        </div>
+        <div style="font-size: 19px; padding-right: 100px;" >
+            <p>
+                I am a Computer Science student at the University of Pittsburgh,
+                minoring in Information Science. I am interested in technology,
+                programming, and finding ways to use software to solve problems.
+            </p>
+            <p>
+                Through my classes, projects, and internships, I have gained
+                experience with programming, web development, databases, and
+                working with technology in professional environments.
+            </p>
+            <p>
+                I enjoy working on projects with other people and learning new
+                skills. I expect to complete my degree in May 2028.
+            </p>
+        </div>
+    </div>
+
+
+    <div class="col-md-4">
+        <div style="padding-top: 25px;">
+            <!-- bootstrap card -->
+            <div class="card" style="border-color: yellow;">
+                <div class="card-body">
+                    <div class="education-list">
+                        <h5 class="card-title">Education</h5>
+                        <ul class="list-group">
+                            <li class="list-group-item">University of Pittsburgh</li>
+                            <li class="list-group-item">Computer Science Major</li>
+                            <li class="list-group-item">Information Science Minor</li>
+                            <li class="list-group-item">Expected Graduation: May 2028</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
